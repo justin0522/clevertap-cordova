@@ -14,7 +14,8 @@
     <preference name="CLEVERTAP_REGION" default=" "/>
 
     <platform name="ios">
-		
+		<hook type="before_plugin_install" src="hooks/ios/patch_podfile_modular_headers.js" />
+        
         <config-file target="*-Info.plist" parent="CleverTapAccountID">
             <string>$CLEVERTAP_ACCOUNT_ID</string>
         </config-file>
